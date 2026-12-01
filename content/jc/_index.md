@@ -1,6 +1,6 @@
 ---
 
-date: 2026-11-26
+date: 2026-12-01
 
 ---
 
@@ -9,6 +9,19 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## November 2026:
 
+* [4MIDABLE-HR: Science motivation and overview of the 4MOST Milky Way disk and bulge high-resolution survey. Stellar physics, star-planet connection, and Galactic archaeology](https://arxiv.org/abs/2611.35043)
+* [The puzzle of the ancient stellar disc of the Large Magellanic Cloud](https://arxiv.org/abs/2611.35109)
+* [A stellar stream from the distant Galactic globular cluster AM-1 discovered in Euclid DR1](https://arxiv.org/abs/2611.35120)
+* [J-PLUS: Photometric stellar parameters for nearly 15 million stars in the fourth data release](https://arxiv.org/abs/2611.35137)
+* [GHOST Commissioning Science Results. V: GHOST spectral analysis of the outermost stars in the extremely metal-poor stream C-19](https://arxiv.org/abs/2611.35356)
+* [Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V](https://arxiv.org/abs/2611.35632)
+* [The Pristine Inner Galaxy Survey (PIGS) XII: Photometric data release and follow-up strategy for 4MOST](https://arxiv.org/abs/2611.37794)
+* [Population Mixture Modeling of the Small Magellanic Cloud](https://arxiv.org/abs/2611.37681)
+* [An evolutionary model of the Milky Way's hot circumgalactic medium](https://arxiv.org/abs/2611.37499)
+* [Vertical breathing in the Milky Way's bar region follows the bar](https://arxiv.org/abs/2611.36839)
+* [DECam Local Volume Exploration Magellanic Clouds (DELVE-MC) Survey Overview](https://arxiv.org/abs/2611.36643)
+* [DELVEing into the LMC and SMC extended stellar periphery: tidal forces and the Stream's stellar counterpart](https://arxiv.org/abs/2611.36642)
+* [Asymmetries in the Kinematics of the Fully Resolved Stellar Disk of M31](https://arxiv.org/abs/2611.36419)
 * [The Splash population confined to the Milky Way bar region](https://arxiv.org/abs/2611.34890)
 * [RR Lyrae stars as distance indicators I. Sample selection and characterisation](https://arxiv.org/abs/2611.33269)
 * [Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia Data Release 3 and deep learning](https://arxiv.org/abs/2611.33660)
