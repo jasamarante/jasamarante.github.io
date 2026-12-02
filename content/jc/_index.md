@@ -9,6 +9,16 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [The chemical side of the Milky Way warp. The [α/M] abundance from Red Giant Branch stars in Gaia DR3 reveals the warped distribution of the disc](https://arxiv.org/abs/2611.39812)
+* [Oxygen-rich Mira variables in the Large Magellanic Cloud](https://arxiv.org/abs/2611.40404)
+* [The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries](https://arxiv.org/abs/2612.00156)
+* [New Angles on the Milky Way: Weighing the Galaxy's Stellar Mass in Chemistry-Orbit Space](https://arxiv.org/abs/2612.00209)
+* [The vertex deviation and tilt of the Milky Way's velocity ellipsoid: I. young and old giants in Gaia DR3](https://arxiv.org/abs/2612.00255)
+* [A vast outer-disc stellar structure biases the inferred mass of the Milky Way](https://arxiv.org/abs/2612.01379)
+* [Investigating the vertical distribution of the disk as a function of radial action: Insight results from TNG50 MW/M31 sample](https://arxiv.org/abs/2612.02023)
+* [The Galactic Archaeology Low-Resolution Disc Survey of WEAVE. First results from Science Verification in the Galactic anticentre](https://arxiv.org/abs/2612.02139)
+* [The SMC is heating up and spreading out with age](https://arxiv.org/abs/2612.02160)
+* [Mapping the Milky Way extinction curve with classical Cepheids](https://arxiv.org/abs/2612.02325)
 * [Non-parametric Spherical Jeans Estimate of the Mass profile of the Milky Way from DESI DR2 halo Stars with NIMBLE](https://arxiv.org/abs/2612.00171)
 
 ## November 2026:
