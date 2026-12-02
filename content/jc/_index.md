@@ -1,14 +1,19 @@
 ---
 
-date: 2026-12-01
+date: 2026-12-02
 
 ---
 
 
 Here I maintain a curated list of MW-related papers posted on ArXiv. I try to keep it updated daily. Besides that, you can find the list of Astro-ph papers discussed during the **<span style="color: #FF8C00;">Galaxy Dynamics Group</span>** meeting at UCLan [here](/jc/uclan/), and during the **<span style="color: #FF8C00;">Milky Way Brazilian Group</span>** meeting [here](/jc/mwbr/). Check [my Mendeley library](https://www.mendeley.com/library/community/astro-ph) for a larger collection.
 
+## December 2026:
+
+* [Non-parametric Spherical Jeans Estimate of the Mass profile of the Milky Way from DESI DR2 halo Stars with NIMBLE](https://arxiv.org/abs/2612.00171)
+
 ## November 2026:
 
+* [Using Element Abundances to Map the Midplane and Warp of the Milky Way Disk](https://arxiv.org/abs/2611.39982)
 * [4MIDABLE-HR: Science motivation and overview of the 4MOST Milky Way disk and bulge high-resolution survey. Stellar physics, star-planet connection, and Galactic archaeology](https://arxiv.org/abs/2611.35043)
 * [The puzzle of the ancient stellar disc of the Large Magellanic Cloud](https://arxiv.org/abs/2611.35109)
 * [A stellar stream from the distant Galactic globular cluster AM-1 discovered in Euclid DR1](https://arxiv.org/abs/2611.35120)

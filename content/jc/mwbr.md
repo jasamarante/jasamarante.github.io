@@ -1,11 +1,16 @@
 ---
 title: "MWBR  Journal Club"
-date: 2026-11-25
+date: 2026-12-02
 draft: false
 
 ---
 
 You can check some nice statistics on this JC [here](https://guilimberg.github.io/mwbr-dash-2026May06/).
+
+## December 2nd 2026:
+
+* Nayara: [Lindblad and Corotation Resonances as the Common Origin of Moving Groups, Diagonal Ridges, and Velocity Waves in the Milky Way Disc](https://arxiv.org/abs/2611.19391)
+* Hélio: [The puzzle of the ancient stellar disc of the Large Magellanic Cloud](https://arxiv.org/abs/2611.35109)
 
 ## November 25th 2026:
 
