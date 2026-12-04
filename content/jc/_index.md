@@ -1,6 +1,6 @@
 ---
 
-date: 2026-12-02
+date: 2026-12-04
 
 ---
 
@@ -9,6 +9,23 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [Reconstructing the Milky Way's dark matter halo from local dark matter experiments](https://arxiv.org/abs/2612.05283)
+* [Did a parent dwarf galaxy produce the spur and cocoon in the accreted globular cluster stream GD-1?](https://arxiv.org/abs/2612.04488)
+* [Hunt for a robust kinematic diagnostic to constrain the bar properties in the Milky Way](https://arxiv.org/abs/2612.04516)
+* [The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies](https://arxiv.org/abs/2612.04899)
+* [The mass and position of the intermediate-mass black hole in ω Centauri from orbit modeling of fast-moving stars](https://arxiv.org/abs/2612.05975)
+* [Beas: A Stellar Stream Discovered in Gaia DR4](https://arxiv.org/abs/2612.06135)
+* [The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?](https://arxiv.org/abs/2612.06229)
+* [The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun](https://arxiv.org/abs/2612.06268)
+* [Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy](https://arxiv.org/abs/2612.04351)
+* [Metal-Poor but Water-Rich: The Protoplanetary Disks of α-Enhanced Stars](https://arxiv.org/abs/2612.02665)
+* [The impact of stellar metallicity on the habitable zone](https://arxiv.org/abs/2612.02692)
+* [Unexpected angular momentum distributions in nearby disc galaxies](https://arxiv.org/abs/2612.03039)
+* [Gaia Data Release 4: Classical pulsating stars, a gold mine for exploring the Milky Way in Space and Time](https://arxiv.org/abs/2612.03531)
+* [Gaia Data Release 4: Specific processing and validation of all-sky RR Lyrae and Cepheid stars - The RR Lyrae sample](https://arxiv.org/abs/2612.03525)
+* [Gaia Data Release 4 - Specific processing and validation of all-sky RR Lyrae and Cepheid stars - The Cepheid sample](https://arxiv.org/abs/2612.03559)
+* [Gaia Data Release 4: High-accuracy dynamics of the nearest stars](https://arxiv.org/abs/2612.03619)
+* [Gaia Data Release 4: From the Magellanic Clouds to M31 and M33](https://arxiv.org/abs/2612.04025)
 * [The chemical side of the Milky Way warp. The [α/M] abundance from Red Giant Branch stars in Gaia DR3 reveals the warped distribution of the disc](https://arxiv.org/abs/2611.39812)
 * [Oxygen-rich Mira variables in the Large Magellanic Cloud](https://arxiv.org/abs/2611.40404)
 * [The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries](https://arxiv.org/abs/2612.00156)
