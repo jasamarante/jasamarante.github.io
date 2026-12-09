@@ -1,6 +1,6 @@
 ---
 
-date: 2026-12-04
+date: 2026-12-09
 
 ---
 
@@ -9,6 +9,12 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions](https://arxiv.org/abs/2612.13680)
+* [Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo](https://arxiv.org/abs/2612.13301)
+* [HD 155358: A Metal-poor Star's Quest for a Home in the Milky Way](https://arxiv.org/abs/2612.11883)
+* [The Galactic Phosphorus Survey. II. A Deficiency in Gaia-Enceladus-Sausage Stars](https://arxiv.org/abs/2612.11884)
+* [Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone](https://arxiv.org/abs/2612.13698)
+* [Early disc galaxies with episodic and efficient star formation at z>5.5 in the VESTRAL simulations](https://arxiv.org/abs/2612.11909)
 * [The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods](https://arxiv.org/abs/2612.06626)
 * [Gravitational-wave tomography of the Galactic warp with double white dwarfs](https://arxiv.org/abs/2612.07661)
 * [The Magpie project II: evolution of the plane of faintest satellite galaxies around Milky Way alike haloes](https://arxiv.org/abs/2612.07677)
