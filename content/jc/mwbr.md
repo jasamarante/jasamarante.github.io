@@ -1,11 +1,15 @@
 ---
 title: "MWBR  Journal Club"
-date: 2026-12-02
+date: 2026-12-09
 draft: false
 
 ---
 
 You can check some nice statistics on this JC [here](https://guilimberg.github.io/mwbr-dash-2026May06/).
+
+## December 9th 2026:
+
+* Guilherme: [Nearly pristine gas in a galaxy 1 billion years after the Big Bang](https://arxiv.org/abs/2610.16509)
 
 ## December 2nd 2026:
 

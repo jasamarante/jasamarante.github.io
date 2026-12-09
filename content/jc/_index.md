@@ -9,6 +9,10 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods](https://arxiv.org/abs/2612.06626)
+* [Gravitational-wave tomography of the Galactic warp with double white dwarfs](https://arxiv.org/abs/2612.07661)
+* [The Magpie project II: evolution of the plane of faintest satellite galaxies around Milky Way alike haloes](https://arxiv.org/abs/2612.07677)
+* [Implications of Gaia DR4 proper motions for the Dynamics of the Local Group](https://arxiv.org/abs/2612.07969)
 * [Reconstructing the Milky Way's dark matter halo from local dark matter experiments](https://arxiv.org/abs/2612.05283)
 * [Did a parent dwarf galaxy produce the spur and cocoon in the accreted globular cluster stream GD-1?](https://arxiv.org/abs/2612.04488)
 * [Hunt for a robust kinematic diagnostic to constrain the bar properties in the Milky Way](https://arxiv.org/abs/2612.04516)
