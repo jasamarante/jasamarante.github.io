@@ -1,6 +1,6 @@
 ---
 
-date: 2026-12-09
+date: 2026-12-10
 
 ---
 
@@ -9,6 +9,10 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [Synthetic Gaia DR4 Catalogs from Hydrodynamical Simulations](https://arxiv.org/abs/2612.13932)
+* [The Milky Way Rotation Curve from Non-Dirichlet General Relativity](https://arxiv.org/abs/2612.13955)
+* [Gaia Data Release 4: The parallax and 3D geometry of the Large Magellanic Cloud](https://arxiv.org/abs/2612.14073)
+* [Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream](https://arxiv.org/abs/2612.15439)
 * [Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions](https://arxiv.org/abs/2612.13680)
 * [Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo](https://arxiv.org/abs/2612.13301)
 * [HD 155358: A Metal-poor Star's Quest for a Home in the Milky Way](https://arxiv.org/abs/2612.11883)
