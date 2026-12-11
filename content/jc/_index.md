@@ -1,6 +1,6 @@
 ---
 
-date: 2026-12-10
+date: 2026-12-11
 
 ---
 
@@ -9,6 +9,12 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES](https://arxiv.org/abs/2612.15636)
+* [The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey](https://arxiv.org/abs/2612.15977)
+* [The Age Machine: A tool for estimating asteroseismically calibrated stellar ages for Gaia DR3 main-sequence stars. A data-driven machine learning approach](https://arxiv.org/abs/2612.16297)
+* [Stellar streams as a way to classify the tiniest satellites of the Milky Way](https://arxiv.org/abs/2612.17222)
+* [Phase-Space Shells from the Milky Way's Last Major Merger](https://arxiv.org/abs/2612.17249)
+* [Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions](https://arxiv.org/abs/2612.17300)
 * [Synthetic Gaia DR4 Catalogs from Hydrodynamical Simulations](https://arxiv.org/abs/2612.13932)
 * [The Milky Way Rotation Curve from Non-Dirichlet General Relativity](https://arxiv.org/abs/2612.13955)
 * [Gaia Data Release 4: The parallax and 3D geometry of the Large Magellanic Cloud](https://arxiv.org/abs/2612.14073)
