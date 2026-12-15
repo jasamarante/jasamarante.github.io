@@ -9,6 +9,10 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample](https://arxiv.org/abs/2612.17784)
+* [No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy]()
+* [Gaia Data Release 4: BP/RP spectra calibration and catalogue](https://arxiv.org/abs/2612.18888)
+* [J-PAS Archaeology with narrow-band photometry: the photometric sensitivity to elemental abundances in stars[(https://arxiv.org/abs/2612.18935)
 * [A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES](https://arxiv.org/abs/2612.15636)
 * [The Flaring Molecular Cloud Disk of the Milky Way and Its Cloud-Motion Support: Insights from the MWISP Survey](https://arxiv.org/abs/2612.15977)
 * [The Age Machine: A tool for estimating asteroseismically calibrated stellar ages for Gaia DR3 main-sequence stars. A data-driven machine learning approach](https://arxiv.org/abs/2612.16297)
