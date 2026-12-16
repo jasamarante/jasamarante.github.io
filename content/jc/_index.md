@@ -1,6 +1,6 @@
 ---
 
-date: 2026-12-11
+date: 2026-12-16
 
 ---
 
@@ -9,6 +9,15 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [A Gaia DR4 Mock Stellar Catalogue, and Using it for Constructing Distance and Transverse Velocity Priors](https://arxiv.org/abs/2612.23146)
+* [The Milky Way as a "Phantom Galaxy": A Bubble-Dominated Disk Sculpted by Stellar Feedback and the Origin of the Radcliffe Wave](https://arxiv.org/abs/2612.23162)
+* [Updated estimate of the Milky Way virial mass from dwarf galaxy satellite kinematics](https://arxiv.org/abs/2612.23194)
+* [Theory of radial heating and migration](https://arxiv.org/abs/2612.23376)
+* [Globular Clusters in the Times of the JWST. III. NIRISS data plus omega Centauri: new insights into stellar populations](https://arxiv.org/abs/2612.24079)
+* [The circular velocity, enclosed mass, and dark matter fraction of the LMC](https://arxiv.org/abs/2612.24486)
+* [Decomposing the LMC: disc, bar, and evidence for a stellar halo](https://arxiv.org/abs/2612.24634)
+* [Galactic streaming motions across different stellar populations in Gaia DR4](https://arxiv.org/abs/2612.24818)
+* [XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps](https://arxiv.org/abs/2612.24882)
 * [Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample](https://arxiv.org/abs/2612.17784)
 * [No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy]()
 * [Gaia Data Release 4: BP/RP spectra calibration and catalogue](https://arxiv.org/abs/2612.18888)

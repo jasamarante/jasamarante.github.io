@@ -1,11 +1,15 @@
 ---
 title: "MWBR  Journal Club"
-date: 2026-12-09
+date: 2026-12-16
 draft: false
 
 ---
 
 You can check some nice statistics on this JC [here](https://guilimberg.github.io/mwbr-dash-2026May06/).
+
+## December 16th 2026:
+
+* Lais: [Snapshots of r-process production in the Milky Way disk](https://arxiv.org/abs/2609.36013)
 
 ## December 9th 2026:
 
