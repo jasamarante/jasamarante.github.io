@@ -1,6 +1,6 @@
 ---
 
-date: 2026-12-16
+date: 2026-12-18
 
 ---
 
@@ -9,6 +9,20 @@ Here I maintain a curated list of MW-related papers posted on ArXiv. I try to ke
 
 ## December 2026:
 
+* [Simulation Based Inference Constraints on the Milky Way - LMC System using Gaia DR4](https://arxiv.org/abs/2612.27403)
+* [Young stars at the edge of the Galactic centre](https://arxiv.org/abs/2612.28131)
+* [A recently disrupted globular cluster in the inner Galaxy revealed by an overdensity of nitrogen-rich stars in Gaia DR4](https://arxiv.org/abs/2612.28773)
+* [Tracing the Origin of the Gaia Snail with Stellar Populations of Different Ages](https://arxiv.org/abs/2612.28792)
+* [Galactic bar vertical breathing in Gaia DR4](https://arxiv.org/abs/2612.29102)
+* [The Evolution of the r-Process Fraction in the Milky Way Disk](https://arxiv.org/abs/2612.29290)
+* [Tuning the Milky Way with bar resonances in Gaia DR4](https://arxiv.org/abs/2612.25297)
+* [Perspective Rotation in the Milky Way Satellite Galaxy Population](https://arxiv.org/abs/2612.25331)
+* [Hypervelocity Stars in Gaia DR4: A Closer Look at RVS Spectra, Epoch Astrometry, and Galactic Center Origin](https://arxiv.org/abs/2612.25759)
+* [Evidence of large-scale coherence of the phase spiral in Gaia DR4](https://arxiv.org/abs/2612.25917)
+* [The hierarchical structure of the Milky Way II. New star clusters and halo candidates confirmed with Gaia DR4](https://arxiv.org/abs/2612.26445)
+* [On the nature of elusive stellar systems in the Milky-Way halo: DELVE 6 and Reticulum III](https://arxiv.org/abs/2612.26555)
+* [A joint dynamical solution for the Galactic potential, bar pattern speed and solar parameters from Gaia DR4](https://arxiv.org/abs/2612.26826)
+* [SpecOrbit: Schwarzschild modelling of integral-field spectroscopic data. A pilot study of barred MaNGA galaxies](https://arxiv.org/abs/2612.26830)
 * [A Gaia DR4 Mock Stellar Catalogue, and Using it for Constructing Distance and Transverse Velocity Priors](https://arxiv.org/abs/2612.23146)
 * [The Milky Way as a "Phantom Galaxy": A Bubble-Dominated Disk Sculpted by Stellar Feedback and the Origin of the Radcliffe Wave](https://arxiv.org/abs/2612.23162)
 * [Updated estimate of the Milky Way virial mass from dwarf galaxy satellite kinematics](https://arxiv.org/abs/2612.23194)
